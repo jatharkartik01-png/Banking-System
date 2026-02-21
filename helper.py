@@ -174,6 +174,3 @@ def save_to_database():
 
     except sqlite3.IntegrityError:
         print("Duplicate phone, email, Aadhaar or PAN")
-
-    finally:
-        conn.close()
