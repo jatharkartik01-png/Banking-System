@@ -46,6 +46,7 @@ def bank_database():
     )
 
     conn.commit()
+    conn.close()
 
 
 bank_database()
