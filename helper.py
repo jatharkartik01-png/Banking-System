@@ -2,6 +2,7 @@ from random import random
 from datetime import datetime as dt
 import sqlite3
 import random
+from database import conn, cursor
 
 
 def create_bank_account():
@@ -132,8 +133,6 @@ def save_to_database():
     DB_NAME = "bank.db"
 
     try:
-        conn = sqlite3.connect(DB_NAME)
-        cursor = conn.cursor()
 
         cursor.execute("PRAGMA foreign_keys = ON")
 

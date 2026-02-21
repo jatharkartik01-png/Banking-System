@@ -21,14 +21,12 @@ def land_page():
  ███████║   ██║   ███████║   ██║   ███████╗██║ ╚═╝ ██║
  ╚══════╝   ╚═╝   ╚══════╝   ╚═╝   ╚══════╝╚═╝     ╚═╝
 
-1.Login 
-2.Create New Account
-3.exit
 """
     )
 
 
 def main():
+    land_page()
     while True:
         print(
             """
